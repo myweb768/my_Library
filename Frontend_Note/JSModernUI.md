@@ -90,7 +90,7 @@ src/
 
 ---
 
-## 4. GSAP
+## 4. <a href="https://gsap.com/docs/v3/" target="_blank" rel="noopener noreferrer">GSAP</a>
 
 ### 4.1 থিওরি: মূল ধারণা
 
@@ -263,7 +263,7 @@ export default function ScrollSection() {
 
 ---
 
-## 5. Three.js
+## 5.<a href="https://threejs.org/docs/" target="_blank" rel="noopener noreferrer">Three.js</a>
 
 ### 5.1 থিওরি: মূল ধারণা
 
@@ -476,7 +476,7 @@ export default function ModelViewer() {
 
 ---
 
-## 6. Chart.js
+## 6. <a href="https://www.chartjs.org/docs/latest/" target="_blank" rel="noopener noreferrer">Chart.js</a>
 
 ### 6.1 থিওরি: মূল ধারণা
 
